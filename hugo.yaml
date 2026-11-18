@@ -1,0 +1,142 @@
+
+# ==========================================
+# Basic Configuration
+# ==========================================
+
+baseURL: "https://RuiHcc.github.io/"
+theme: ["PaperMod"]
+
+defaultContentLanguage: zh
+defaultContentLanguageInSubdir: false
+
+enableRobotsTXT: true
+
+# ==========================================
+# Multilingual Configuration
+# ==========================================
+
+languages:
+  zh:
+    contentDir: content/zh
+    label: 简体中文
+    locale: zh-CN
+    title: 我的学习笔记
+    weight: 1
+
+    params:
+      languageAltTitle: 简体中文
+      author: RuiHcc
+      description: 个人学习笔记、科研记录与技术探索
+      homeInfoParams:
+        Title: "Welcome to My Learning Notes"
+        Content: >
+          这里记录我的技术学习、科研思考与项目实践。
+          主要关注机器人、人工智能、计算机科学以及相关领域的探索。
+
+    menus:
+      main:
+        - name: 归档
+          pageRef: /archives
+          weight: 10
+        - name: 搜索
+          pageRef: /search
+          weight: 20
+
+  en:
+    contentDir: content/en
+    label: English
+    locale: en-US
+    title: My Learning Notes
+    weight: 2
+
+    params:
+      languageAltTitle: English
+      author: RuiHcc
+      description: Personal Learning Notes and Technical Explorations
+      homeInfoParams:
+        Title: "Welcome to My Learning Notes"
+        Content: >
+          A personal knowledge base documenting my learning journey,
+          research interests, engineering projects and technical explorations.
+
+    menus:
+      main:
+        - name: Archives
+          pageRef: /archives
+          weight: 10
+        - name: Search
+          pageRef: /search
+          weight: 20
+
+# ==========================================
+# Theme Configuration
+# ==========================================
+
+params:
+  env: production
+  # 固定使用亮色主题
+  defaultTheme: light
+
+  # 隐藏主题切换按钮
+  disableThemeToggle: true
+
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: true
+  # 目录标题
+  TocSide: left
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowWordCount: true
+
+  displayFullLangName: true
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys:
+      - title
+      - permalink
+      - summary
+      - content
+
+# ==========================================
+# Search Configuration
+# ==========================================
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+# ==========================================
+# Markup Configuration
+# ==========================================
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ['\[', '\]']
+            - ['$$', '$$']
+          inline:
+            - ['\(', '\)']
+
+  highlight:
+    codeFences: true
+    guessSyntax: false
+    noClasses: true
+    style: github
+    lineNos: false

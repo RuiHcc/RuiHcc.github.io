@@ -1,0 +1,687 @@
+
+/* =========================================
+   My Learning Blog
+   Lil'Log-inspired Academic Style 网站的第一版样式
+   ========================================= */
+    
+
+/* 1. Global Colors */
+
+:root {
+    --theme: #ffffff;
+    --entry: #ffffff;
+
+    --primary: #222222;
+    --secondary: #666666;
+
+    --tertiary: #eeeeee;
+    --content: #333333;
+
+    --code-block-bg: #f6f6f6;
+    --code-bg: #f2f2f2;
+
+    --border: #e5e5e5;
+}
+
+
+/* 2. Global Typography */
+
+body {
+    font-family:
+        "Helvetica Neue",
+        "Arial",
+        "Noto Sans SC",
+        "Microsoft YaHei",
+        sans-serif;
+
+    background: #ffffff;
+    color: #333333;
+
+    line-height: 1.75;
+    letter-spacing: 0.01em;
+}
+
+
+/* 3. Page Width */
+
+.main {
+    max-width: 820px;
+}
+
+
+/* 4. Navigation Bar */
+
+.header {
+    background: #ffffff;
+}
+
+.nav {
+    max-width: 1100px;
+}
+
+.logo a {
+    font-size: 21px;
+    font-weight: 600;
+    color: #222222;
+}
+
+#menu a {
+    font-size: 14px;
+    color: #444444;
+}
+
+#menu a:hover {
+    color: #000000;
+}
+
+
+/* 5. Home Introduction */
+
+.home-info {
+    margin: 55px 0 45px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.home-info h1 {
+    font-size: 2rem;
+    font-weight: 650;
+    color: #222222;
+    letter-spacing: -0.025em;
+}
+
+.home-info .entry-content {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #666666;
+}
+
+
+/* 6. Post List - Remove Cards */
+
+.post-entry {
+    background: transparent !important;
+    border: none;
+    border-bottom: 1px solid #e8e8e8;
+
+    border-radius: 0;
+    box-shadow: none;
+
+    padding: 24px 0;
+    margin: 0;
+
+    transition: none;
+}
+
+.post-entry:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.post-entry:first-child {
+    border-top: 1px solid #e8e8e8;
+}
+
+
+/* 7. Post Titles */
+
+.entry-header h2 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #222222;
+    letter-spacing: -0.015em;
+}
+
+.entry-header h2 a {
+    color: #222222;
+}
+
+.entry-header h2 a:hover {
+    color: #666666;
+}
+
+
+/* 8. Post Summary */
+
+.entry-content {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* 9. Post Metadata */
+
+.entry-footer {
+    font-size: 12px;
+    color: #888888;
+}
+
+
+/* 10. Article Page */
+
+.post-single {
+    background: #ffffff;
+}
+
+.post-title {
+    font-size: 2.2rem;
+    font-weight: 650;
+    line-height: 1.4;
+    color: #222222;
+}
+
+.post-content {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #333333;
+}
+
+.post-content h2 {
+    margin-top: 2.5em;
+    margin-bottom: 1em;
+
+    font-size: 1.65rem;
+    font-weight: 650;
+
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 0.4em;
+}
+
+.post-content h3 {
+    margin-top: 2em;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+
+/* 11. Code Blocks */
+
+.post-content pre {
+    background: #f6f6f6 !important;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+
+    padding: 18px;
+}
+
+.post-content code {
+    font-size: 0.9em;
+}
+
+
+/* 12. Blockquotes */
+
+.post-content blockquote {
+    border-inline-start: 3px solid #cccccc;
+    background: #fafafa;
+    color: #555555;
+    padding: 12px 20px;
+}
+
+
+/* 13. Links */
+
+.post-content a {
+    color: #2563a6;
+    text-decoration: none;
+}
+
+.post-content a:hover {
+    text-decoration: underline;
+}
+
+
+/* 14. Tags */
+
+.post-tags a {
+    background: #f5f5f5;
+    border: 1px solid #e5e5e5;
+    border-radius: 3px;
+    color: #555555;
+}
+
+
+/* 15. Footer */
+
+.footer {
+    color: #888888;
+    font-size: 12px;
+    border-top: 1px solid #eeeeee;
+    margin-top: 50px;
+}
+
+
+/* 16. Table of Contents */
+
+.toc {
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+}
+
+/* 全局白色背景 */
+html,
+body,
+#top,
+.main,
+.list,
+.home-info {
+    background-color: #ffffff !important;
+}
+
+/* 统一正文颜色 */
+body {
+    color: #333333;
+}
+
+/* 首页介绍区域 */
+.home-info {
+    margin-top: 65px;
+    margin-bottom: 35px;
+    padding: 0;
+}
+
+/* PaperMod 首页第一篇文章的特殊布局 */
+.first-entry {
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 24px 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* 普通文章列表 */
+.post-entry {
+    margin: 0 !important;
+    padding: 24px 0 !important;
+
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* 文章标题 */
+.entry-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+/* 文章摘要 */
+.entry-content {
+    font-size: 14px;
+    line-height: 1.85;
+    color: #666666;
+
+    margin-top: 6px;
+}
+
+/* 文章元信息 */
+.entry-footer {
+    font-size: 12px;
+    color: #999999;
+
+    margin-top: 10px;
+}
+
+/* 鼠标悬停不产生卡片动画 */
+.post-entry:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* =========================================
+   Final Homepage Polish
+   ========================================= */
+
+/* 首页统一内容宽度 */
+.main {
+    max-width: 900px;
+}
+
+/* 首页介绍 */
+.home-info {
+    margin-top: 55px;
+    margin-bottom: 38px;
+}
+
+/* 首页标题 */
+.home-info h1 {
+    font-size: 32px;
+    line-height: 1.4;
+    font-weight: 650;
+}
+
+/* 文章标题 */
+.entry-header h2 {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+/* 文章列表间距 */
+.post-entry,
+.first-entry {
+    padding-top: 22px !important;
+    padding-bottom: 22px !important;
+}
+
+/* 文章列表分隔线 */
+.post-entry:first-child,
+.first-entry {
+    border-top: 1px solid #e8e8e8 !important;
+    border-bottom: 1px solid #e8e8e8 !important;
+}
+
+
+/* =========================================
+   Article Reading Experience
+   ========================================= */
+
+/* 文章整体宽度 */
+.post-single {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 文章标题 */
+.post-title {
+    font-size: 2.35rem;
+    line-height: 1.4;
+    font-weight: 650;
+    color: #222222;
+    margin-bottom: 12px;
+}
+
+/* 文章元信息 */
+.post-meta {
+    font-size: 13px;
+    color: #888888;
+    margin-bottom: 28px;
+}
+
+/* 正文 */
+.post-content {
+    font-size: 16px;
+    line-height: 1.85;
+    color: #333333;
+}
+
+/* 一级章节标题 */
+.post-content h2 {
+    font-size: 1.65rem;
+    font-weight: 650;
+    line-height: 1.5;
+
+    margin-top: 2.2em;
+    margin-bottom: 0.9em;
+
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* 二级章节标题 */
+.post-content h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+
+    border: none;
+    padding: 0;
+}
+
+/* 三级章节标题 */
+.post-content h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+
+    margin-top: 1.5em;
+    margin-bottom: 0.7em;
+}
+
+/* 正文段落 */
+.post-content p {
+    margin-top: 0;
+    margin-bottom: 1.2em;
+}
+
+/* 列表 */
+.post-content ul,
+.post-content ol {
+    padding-left: 1.8em;
+    margin-bottom: 1.2em;
+}
+
+/* 表格 */
+.post-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.post-content th,
+.post-content td {
+    border: 1px solid #e5e5e5;
+    padding: 10px 14px;
+}
+
+.post-content th {
+    background: #f7f7f7;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   Table of Contents
+   ========================================= */
+
+.toc {
+    background: #ffffff !important;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+
+    padding: 16px 20px;
+    margin: 28px 0 36px;
+
+    box-shadow: none;
+}
+
+/* 目录标题 */
+.toc .inner > summary {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333333;
+}
+
+/* 目录文字 */
+.toc ul {
+    margin-top: 12px;
+    padding-left: 22px;
+}
+
+.toc li {
+    margin: 7px 0;
+    line-height: 1.6;
+}
+
+/* 目录链接 */
+.toc a {
+    color: #555555;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.toc a:hover {
+    color: #111111;
+    text-decoration: underline;
+}
+
+/* =========================================
+   Code Block Color Fix
+   ========================================= */
+
+/* 代码块整体 */
+.post-content pre {
+    background-color: #f6f8fa !important;
+    color: #24292f !important;
+
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+
+    padding: 18px 20px;
+    overflow-x: auto;
+}
+
+/* 代码容器 */
+.post-content pre code {
+    background: transparent !important;
+    color: #24292f !important;
+
+    font-family:
+        "Cascadia Code",
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* 保留 Chroma 生成的 token 颜色 */
+.post-content pre code span {
+    /* 不覆盖 span 的 color */
+}
+
+
+/* =========================================
+   Fixed Left TOC - Refined Version
+   ========================================= */
+
+@media screen and (min-width: 1500px) {
+
+    /* 左侧固定目录 */
+    .post-single .toc {
+        position: fixed !important;
+
+        top: 110px;
+
+        /* 目录宽度 */
+        width: 260px;
+        box-sizing: border-box;
+
+        /* 目录位置 */
+        left: max(
+            24px,
+            calc((100vw - 900px) / 2 - 300px)
+        );
+
+        /* 限制目录高度 */
+        height: fit-content;
+        max-height: 65vh;
+
+        /* 超出部分内部滚动 */
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        /* 外观 */
+        margin: 0 !important;
+        padding: 16px 18px;
+
+        background: #ffffff !important;
+        border: none;
+        border-left: 2px solid #e5e5e5;
+        border-radius: 0;
+        box-shadow: none;
+
+        z-index: 100;
+    }
+
+    /* 目录标题 */
+    .post-single .toc summary {
+        font-size: 14px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 10px;
+    }
+
+    /* 目录列表 */
+    .post-single .toc ul {
+        padding-left: 18px;
+        margin: 8px 0;
+    }
+
+    .post-single .toc li {
+        margin: 6px 0;
+        line-height: 1.55;
+    }
+
+    /* 目录文字 */
+    .post-single .toc a {
+        display: inline;
+        color: #666666;
+        font-size: 13px;
+        line-height: 1.6;
+        text-decoration: none;
+        overflow-wrap: anywhere;
+    }
+
+    .post-single .toc a:hover {
+        color: #2563a6;
+    }
+
+    /* 美化滚动条 */
+    .post-single .toc::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    .post-single .toc::-webkit-scrollbar-thumb {
+        background: #d0d0d0;
+        border-radius: 4px;
+    }
+
+    .post-single .toc::-webkit-scrollbar-track {
+        background: transparent;
+    }
+}
+
+
+/* =========================================
+   Academic Figure Style
+   ========================================= */
+
+.post-content .academic-figure {
+    max-width: 100%;
+    margin: 36px auto;
+    text-align: center;
+}
+
+.post-content .academic-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+.post-content .academic-figure figcaption {
+    margin-top: 12px;
+    color: #666666;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.academic-figure__label {
+    font-weight: 600;
+    color: #444444;
+}

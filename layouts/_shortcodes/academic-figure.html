@@ -1,0 +1,37 @@
+
+{{- $page := .Page -}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $caption := .Get "caption" | default "" -}}
+{{- $width := .Get "width" | default "900" -}}
+
+{{- $image := $page.Resources.GetMatch $src -}}
+
+{{- if not $image -}}
+    {{- errorf "Academic figure image not found: %s in %s" $src $page.Path -}}
+{{- else -}}
+
+    {{- $number := $page.Store.Add "academicFigureCount" 1 -}}
+
+    <figure class="academic-figure">
+        <img
+            src="{{ $image.RelPermalink }}"
+            alt="{{ $alt }}"
+            width="{{ $width }}"
+            loading="lazy"
+        >
+
+        <figcaption>
+            <span class="academic-figure__label">
+                {{- if eq $page.Language.Lang "zh" -}}
+                    图 {{ $number }}.
+                {{- else -}}
+                    Figure {{ $number }}.
+                {{- end -}}
+            </span>
+
+            {{ $caption | markdownify }}
+        </figcaption>
+    </figure>
+
+{{- end -}}
