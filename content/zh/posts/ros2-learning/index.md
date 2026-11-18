@@ -29,7 +29,7 @@ ros2 topic list
 
 
 {{< academic-figure
-    src="images\ros2_architecture.png"
+    src="images/ros2_architecture.png"
     alt="ROS2 系统架构图"
     caption="ROS2 系统架构示意图"
     width="750">}}
